@@ -1,6 +1,6 @@
 Name:		jaf
 Version:	1.2.1
-Release:	5%{?dist}
+Release:	4%{?dist}
 Summary:	JavaBeans Activation Framework
 
 License:	BSD
@@ -9,7 +9,6 @@ URL:		https://github.com/eclipse-ee4j/jaf
 Source0:	https://github.com/eclipse-ee4j/jaf/archive/%{version}.tar.gz
 
 BuildArch:	noarch
-ExclusiveArch: x86_64
 
 BuildRequires:	junit
 BuildRequires:	maven-local
@@ -71,9 +70,6 @@ cp -r %{_builddir}/%{name}-%{version}/activation/src/main/java/javax/ %{_builddi
 %doc README.md
 
 %changelog
-* Thu Mar 04 2021 Alex Macdonald <almacdon@redhat.com> - 1.2.1-5
-- Add ExclusiveArch: x86_64
-
 * Tue May 19 2020 Alex Macdonald <almacdon@redhat.com> - 1.2.1-4
 - Add BuildRequires on junit
 
